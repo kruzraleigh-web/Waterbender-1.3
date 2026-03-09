@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waterbender Waves</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <header class="hud">
+      <div class="hud-left">
+        <div class="stat"><span>Health</span><div class="bar"><div id="healthFill" class="fill health"></div></div></div>
+        <div class="stat"><span>Orb</span><div class="bar"><div id="orbFill" class="fill orb"></div></div></div>
+      </div>
+      <div class="hud-center">
+        <h1>Waterbender Waves</h1>
+        <p id="waveInfo">Wave 1 · Level 1</p>
+      </div>
+      <div class="hud-right">
+        <p id="scoreInfo">Score: 0</p>
+        <p id="abilityInfo">Ability: Water Whip</p>
+      </div>
+    </header>
+
+    <canvas id="gameCanvas" width="1200" height="640"></canvas>
+
+    <section class="controls">
+      <p><strong>Move:</strong> WASD · <strong>Jump:</strong> Space · <strong>Drag orb:</strong> Mouse · <strong>Ice mode while dragging:</strong> Shift</p>
+      <button id="restartBtn">Restart Game</button>
+    </section>
+  </div>
+
+  <div id="levelUpPanel" class="panel hidden">
+    <h2>Wave Cleared! Choose an upgrade</h2>
+    <div id="upgradeButtons" class="upgrade-buttons"></div>
+  </div>
+
+  <div id="gameOverPanel" class="panel hidden">
+    <h2>Defeated</h2>
+    <p id="finalScore">Score: 0</p>
+    <button id="restartFromGameOver">Try Again</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

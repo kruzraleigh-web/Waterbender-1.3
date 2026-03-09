@@ -1,0 +1,129 @@
+/*
+  Waterbender Waves styles
+  ------------------------
+  This stylesheet keeps the UI readable and gives the game a clean, stylized look.
+  Everything is beginner friendly, so selectors are simple and heavily grouped.
+*/
+
+:root {
+  --bg-dark: #08141f;
+  --bg-mid: #0f2740;
+  --accent-water: #33bfff;
+  --accent-ice: #9fe8ff;
+  --enemy: #ff6464;
+  --text: #e6f7ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: radial-gradient(circle at top, var(--bg-mid), var(--bg-dark));
+  color: var(--text);
+}
+
+.game-shell {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 12px;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.hud h1 {
+  margin: 0;
+  font-size: 1.3rem;
+  letter-spacing: 0.03rem;
+}
+
+.hud p {
+  margin: 4px 0;
+}
+
+.stat {
+  margin-bottom: 8px;
+}
+
+.bar {
+  width: 220px;
+  height: 14px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  width: 100%;
+  transition: width 0.2s linear;
+}
+
+.fill.health {
+  background: linear-gradient(90deg, #59e0ff, #0088ff);
+}
+
+.fill.orb {
+  background: linear-gradient(90deg, #8dffff, #38c8ff);
+}
+
+#gameCanvas {
+  width: 100%;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  border-radius: 8px;
+  background: linear-gradient(#16395b, #0a1f34 62%, #05101d);
+  display: block;
+}
+
+.controls {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+button {
+  background: #1d9ad6;
+  border: none;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #35b2ee;
+}
+
+.panel {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(460px, 92vw);
+  height: fit-content;
+  top: 20%;
+  background: rgba(6, 17, 30, 0.95);
+  border: 2px solid rgba(76, 188, 255, 0.7);
+  border-radius: 12px;
+  padding: 18px;
+  z-index: 10;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.upgrade-buttons {
+  display: grid;
+  gap: 8px;
+}
